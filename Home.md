@@ -1,6 +1,5 @@
 ## Welcome to the Maize-Game wiki!
 
-![Final1 Choice](https://user-images.githubusercontent.com/76457753/119342909-003c4c00-bc96-11eb-8f43-f4cfc9562628.png)
+![Web 1920 – 1](https://user-images.githubusercontent.com/76457753/120485155-1b087200-c3b4-11eb-9272-75914d309dec.png)
 
 # The Menu
-![Menu](https://user-images.githubusercontent.com/76457753/120291873-119fdc80-c2c4-11eb-964a-954a2297100a.png)
